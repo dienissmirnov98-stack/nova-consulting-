@@ -4,396 +4,470 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PINK PANTHER — Barbershop</title>
-<style>
-:root{--bg:#050709;--panel:#0b0f12;--pink:#f04b8a;--text:#f7f7f7;--muted:#b7bcc2;--line:#242a30}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
-a{color:inherit;text-decoration:none}
 
-.container{width:min(1180px,calc(100% - 40px));margin:auto}
+<style>
+:root{
+  --bg:#050709;
+  --panel:#0b0f12;
+  --pink:#f04b8a;
+  --text:#f7f7f7;
+  --muted:#b7bcc2;
+  --line:#242a30
+}
+
+*{
+  box-sizing:border-box
+}
+
+html{
+  scroll-behavior:smooth
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,Helvetica,sans-serif
+}
+
+a{
+  color:inherit;
+  text-decoration:none
+}
+
+.container{
+  width:min(1180px,calc(100% - 40px));
+  margin:auto
+}
+
+/* HEADER */
 
 header{
-position:sticky;
-top:0;
-z-index:20;
-background:rgba(5,7,9,.94);
-backdrop-filter:blur(12px);
-border-bottom:1px solid var(--line)
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(5,7,9,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line)
 }
 
 .nav{
-height:84px;
-display:flex;
-align-items:center;
-gap:35px
+  height:84px;
+  display:flex;
+  align-items:center;
+  gap:35px
 }
 
 .brand{
-display:flex;
-align-items:center;
-gap:12px;
-margin-right:auto
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-right:auto
 }
 
 .brand-mark{
-font-size:34px;
-color:var(--pink)
+  font-size:34px;
+  color:var(--pink)
 }
 
 .brand-name{
-font-weight:800;
-font-size:24px;
-color:var(--pink)
+  font-weight:800;
+  font-size:24px;
+  color:var(--pink)
 }
 
 .brand-sub{
-display:block;
-font-size:11px;
-letter-spacing:4px;
-margin-top:2px
+  display:block;
+  font-size:11px;
+  letter-spacing:4px;
+  margin-top:2px
 }
 
 nav{
-display:flex;
-gap:34px;
-font-size:15px
+  display:flex;
+  gap:34px;
+  font-size:15px
 }
 
 nav a:hover{
-color:#ff6da3
+  color:#ff6da3
 }
 
 .btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-border:1px solid var(--pink);
-border-radius:7px;
-padding:13px 22px;
-color:#fff;
-background:transparent;
-transition:.2s
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid var(--pink);
+  border-radius:7px;
+  padding:13px 22px;
+  color:#fff;
+  background:transparent;
+  transition:.2s
+}
+
+.btn:hover{
+  background:var(--pink);
+  color:#090a0c
 }
 
 .btn.primary{
-background:var(--pink);
-color:#090a0c;
-font-weight:700
+  background:var(--pink);
+  color:#090a0c;
+  font-weight:700
 }
 
+.btn.primary:hover{
+  opacity:.9
+}
+
+/* HERO */
+
 .hero{
-min-height:600px;
-display:grid;
-grid-template-columns:34% 66%;
-border-bottom:1px solid var(--line)
+  min-height:600px;
+  display:grid;
+  grid-template-columns:34% 66%;
+  border-bottom:1px solid var(--line)
 }
 
 .hero-copy{
-padding:85px 35px 55px 0;
-display:flex;
-flex-direction:column;
-justify-content:center
+  padding:85px 35px 55px 0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center
 }
 
 .eyebrow{
-font-size:25px;
-letter-spacing:1px
+  font-size:25px;
+  letter-spacing:1px
 }
 
 h1{
-font-size:46px;
-line-height:1.05;
-margin:8px 0 28px;
-color:var(--pink);
-letter-spacing:1px
+  font-size:46px;
+  line-height:1.05;
+  margin:8px 0 28px;
+  color:var(--pink);
+  letter-spacing:1px
 }
 
 .hero-copy p{
-font-size:17px;
-line-height:1.65;
-color:var(--muted)
+  font-size:17px;
+  line-height:1.65;
+  color:var(--muted)
 }
+
+/* CONTACTS */
 
 .contact{
-margin-top:30px;
-display:grid;
-gap:17px
+  margin-top:30px;
+  display:grid;
+  gap:17px
 }
 
-.contact div{
-display:flex;
-gap:14px;
-align-items:center
+.contact-link{
+  display:flex;
+  gap:14px;
+  align-items:center;
+  color:inherit;
+  text-decoration:none;
+  transition:.2s
+}
+
+.contact-link:hover{
+  color:var(--pink)
+}
+
+.contact-link:hover .icon{
+  transform:scale(1.1)
 }
 
 .icon{
-color:var(--pink);
-font-size:22px;
-width:25px;
-text-align:center
+  color:var(--pink);
+  font-size:22px;
+  width:25px;
+  text-align:center;
+  transition:.2s
 }
 
 .socials{
-display:flex;
-gap:13px;
-margin-top:5px
+  display:flex;
+  gap:13px;
+  margin-top:5px
 }
 
 .socials a{
-width:48px;
-height:48px;
-border:1px solid var(--pink);
-border-radius:50%;
-display:grid;
-place-items:center;
-color:var(--pink);
-font-weight:bold
+  width:48px;
+  height:48px;
+  border:1px solid var(--pink);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--pink);
+  font-weight:bold;
+  transition:.2s
 }
 
+.socials a:hover{
+  background:var(--pink);
+  color:#050709
+}
+
+/* HERO PHOTO */
+
 .hero-photo{
-min-height:600px;
-background:url('reference.png') 63% 14%/auto 780px no-repeat;
-position:relative;
-overflow:hidden
+  min-height:600px;
+  background:url('reference.png') 63% 14%/auto 780px no-repeat;
+  position:relative;
+  overflow:hidden
 }
 
 .hero-photo:after{
-content:"";
-position:absolute;
-inset:0;
-background:linear-gradient(
-90deg,
-var(--bg),
-transparent 16%,
-transparent 88%,
-rgba(5,7,9,.2)
-)
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    90deg,
+    var(--bg),
+    transparent 16%,
+    transparent 88%,
+    rgba(5,7,9,.2)
+  )
 }
 
+/* SECTIONS */
+
 section{
-padding:65px 0;
-border-bottom:1px solid var(--line)
+  padding:65px 0;
+  border-bottom:1px solid var(--line)
 }
 
 .section-title{
-font-size:24px;
-letter-spacing:1px;
-margin:0 0 32px
+  font-size:24px;
+  letter-spacing:1px;
+  margin:0 0 32px
 }
 
 .section-title:after{
-content:"";
-display:block;
-width:55px;
-height:2px;
-background:var(--pink);
-margin-top:10px
+  content:"";
+  display:block;
+  width:55px;
+  height:2px;
+  background:var(--pink);
+  margin-top:10px
 }
 
+/* SERVICES */
+
 .services-layout{
-display:grid;
-grid-template-columns:1.1fr .9fr;
-gap:40px
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:40px
 }
 
 .services{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:12px
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px
 }
 
 .service{
-border:1px solid #30363c;
-border-radius:9px;
-padding:25px;
-min-height:145px;
-background:#080c0f
+  border:1px solid #30363c;
+  border-radius:9px;
+  padding:25px;
+  min-height:145px;
+  background:#080c0f
 }
 
 .service h3{
-margin:0 0 8px;
-font-size:17px
+  margin:0 0 8px;
+  font-size:17px
 }
 
 .service p{
-margin:0;
-color:var(--muted);
-font-size:13px;
-line-height:1.5
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.5
 }
 
 .price{
-display:block;
-margin-top:17px;
-color:var(--pink);
-font-size:18px;
-font-weight:700
+  display:block;
+  margin-top:17px;
+  color:var(--pink);
+  font-size:18px;
+  font-weight:700
 }
+
+/* PLACE */
 
 .place-photo{
-border:1px solid var(--pink);
-border-radius:10px;
-min-height:360px;
-background:url('reference.png') 71% 55%/auto 630px no-repeat
+  border:1px solid var(--pink);
+  border-radius:10px;
+  min-height:360px;
+  background:url('reference.png') 71% 55%/auto 630px no-repeat
 }
 
+/* MASTER */
+
 .master{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:55px;
-align-items:center
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center
 }
 
 .master-photo{
-min-height:540px;
-border-radius:10px;
-background:url('reference.png') 35% 77%/auto 900px no-repeat
+  min-height:540px;
+  border-radius:10px;
+  background:url('reference.png') 35% 77%/auto 900px no-repeat
 }
 
 .label{
-color:var(--pink);
-font-size:14px;
-letter-spacing:2px
+  color:var(--pink);
+  font-size:14px;
+  letter-spacing:2px
 }
 
 h2{
-font-size:34px;
-margin:8px 0 20px
+  font-size:34px;
+  margin:8px 0 20px
 }
 
 .master-copy p{
-color:var(--muted);
-font-size:16px;
-line-height:1.7
+  color:var(--muted);
+  font-size:16px;
+  line-height:1.7
 }
 
 .values{
-display:grid;
-gap:22px;
-margin:30px 0
+  display:grid;
+  gap:22px;
+  margin:30px 0
 }
 
 .value{
-display:grid;
-grid-template-columns:42px 1fr;
-gap:14px
+  display:grid;
+  grid-template-columns:42px 1fr;
+  gap:14px
 }
 
 .vicon{
-font-size:28px;
-color:var(--pink)
+  font-size:28px;
+  color:var(--pink)
 }
 
 .value strong{
-display:block;
-margin-bottom:6px
+  display:block;
+  margin-bottom:6px
 }
 
 .value span{
-color:var(--muted);
-font-size:14px
+  color:var(--muted);
+  font-size:14px
 }
 
+/* FOOTER */
+
 footer{
-padding:45px 0;
-color:var(--muted)
+  padding:45px 0;
+  color:var(--muted)
 }
 
 .footer-grid{
-display:flex;
-justify-content:space-between;
-gap:30px;
-align-items:center
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  align-items:center
 }
 
 .small-brand{
-color:var(--pink);
-font-size:20px;
-font-weight:800
+  color:var(--pink);
+  font-size:20px;
+  font-weight:800
 }
 
 .mobile-menu{
-display:none
+  display:none
 }
+
+/* MOBILE */
 
 @media(max-width:850px){
 
-.container{
-width:min(100% - 28px,600px)
-}
+  .container{
+    width:min(100% - 28px,600px)
+  }
 
-.nav{
-height:72px
-}
+  .nav{
+    height:72px
+  }
 
-.brand-name{
-font-size:19px
-}
+  .brand-name{
+    font-size:19px
+  }
 
-.brand-sub{
-font-size:9px
-}
+  .brand-sub{
+    font-size:9px
+  }
 
-nav{
-display:none
-}
+  nav{
+    display:none
+  }
 
-.mobile-menu{
-display:block;
-color:var(--pink);
-font-size:25px
-}
+  .mobile-menu{
+    display:block;
+    color:var(--pink);
+    font-size:25px
+  }
 
-.hero{
-grid-template-columns:1fr
-}
+  .hero{
+    grid-template-columns:1fr
+  }
 
-.hero-copy{
-padding:55px 0 35px
-}
+  .hero-copy{
+    padding:55px 0 35px
+  }
 
-.hero-photo{
-height:420px;
-min-height:0;
-background-size:auto 540px;
-background-position:55% 12%
-}
+  .hero-photo{
+    height:420px;
+    min-height:0;
+    background-size:auto 540px;
+    background-position:55% 12%
+  }
 
-h1{
-font-size:38px
-}
+  h1{
+    font-size:38px
+  }
 
-.eyebrow{
-font-size:21px
-}
+  .eyebrow{
+    font-size:21px
+  }
 
-.services-layout,
-.master{
-grid-template-columns:1fr;
-gap:25px
-}
+  .services-layout,
+  .master{
+    grid-template-columns:1fr;
+    gap:25px
+  }
 
-.services{
-grid-template-columns:1fr
-}
+  .services{
+    grid-template-columns:1fr
+  }
 
-.place-photo{
-min-height:300px
-}
+  .place-photo{
+    min-height:300px
+  }
 
-.master-photo{
-min-height:430px
-}
+  .master-photo{
+    min-height:430px
+  }
 
-section{
-padding:48px 0
-}
+  section{
+    padding:48px 0
+  }
 
-.footer-grid{
-flex-direction:column;
-align-items:flex-start
-}
+  .footer-grid{
+    flex-direction:column;
+    align-items:flex-start
+  }
 
 }
 </style>
@@ -402,216 +476,320 @@ align-items:flex-start
 <body>
 
 <header>
-<div class="container nav">
+  <div class="container nav">
 
-<a class="brand" href="#">
-<span class="brand-mark">🐾</span>
-<span>
-<span class="brand-name">PINK PANTHER</span>
-<span class="brand-sub">BARBERSHOP</span>
-</span>
-</a>
+    <a class="brand" href="#">
+      <span class="brand-mark">🐾</span>
 
-<nav>
-<a href="#services">Услуги</a>
-<a href="#prices">Цены</a>
-<a href="#contacts">Контакты</a>
-</nav>
+      <span>
+        <span class="brand-name">PINK PANTHER</span>
+        <span class="brand-sub">BARBERSHOP</span>
+      </span>
+    </a>
 
-<a class="btn" href="#contacts">Записаться онлайн</a>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
 
-<span class="mobile-menu">☰</span>
+    <a class="btn" href="#contacts">
+      Записаться онлайн
+    </a>
 
-</div>
+    <span class="mobile-menu">☰</span>
+
+  </div>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero">
 
-<div class="container hero-copy">
+  <div class="container hero-copy">
 
-<div class="eyebrow">НЕ ПРОСТО СТРИЖКА.</div>
+    <div class="eyebrow">
+      НЕ ПРОСТО СТРИЖКА.
+    </div>
 
-<h1>СТИЛЬ ЖИЗНИ.</h1>
+    <h1>
+      СТИЛЬ ЖИЗНИ.
+    </h1>
 
-<p>
-Мужские стрижки, борода и уход — для тех, кто ценит качество и атмосферу.
-</p>
+    <p>
+      Мужские стрижки, борода и уход — для тех,
+      кто ценит качество и атмосферу.
+    </p>
 
-<div class="contact" id="contacts">
+    <div class="contact" id="contacts">
 
-<div>
-<span class="icon">⌖</span>
-<span>
-Курляндская, 35<br>
-<small style="color:var(--muted)">Отель Areal inn</small>
-</span>
-</div>
+      <!-- АДРЕС -->
 
-<div>
-<span class="icon">⌕</span>
-<span>+7 (999) 781-71-05</span>
-</div>
+      <a
+        class="contact-link"
+        href="https://yandex.ru/maps/?text=Курляндская%2C%2035%2C%20Санкт-Петербург"
+        target="_blank"
+        rel="noopener"
+      >
+        <span class="icon">⌖</span>
 
-<div class="socials">
-<a href="#">◎</a>
-<a href="#">vk</a>
-<a href="#">➤</a>
-</div>
+        <span>
+          Курляндская, 35<br>
+          <small style="color:var(--muted)">
+            Отель Areal inn
+          </small>
+        </span>
+      </a>
 
-</div>
+      <!-- ТЕЛЕФОН -->
 
-</div>
+      <a
+        class="contact-link"
+        href="tel:+79997817105"
+      >
+        <span class="icon">⌕</span>
+        <span>+7 (999) 781-71-05</span>
+      </a>
 
-<div class="hero-photo"></div>
+      <!-- TELEGRAM -->
+
+      <div class="socials">
+
+        <a
+          href="https://t.me/Dora_wox"
+          target="_blank"
+          rel="noopener"
+          aria-label="Telegram"
+        >
+          ➤
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="hero-photo"></div>
 
 </section>
 
+
+<!-- УСЛУГИ -->
 
 <section id="services">
 
-<div class="container services-layout">
+  <div class="container services-layout">
 
-<div>
+    <div>
 
-<h2 class="section-title" id="prices">УСЛУГИ И ЦЕНЫ</h2>
+      <h2 class="section-title" id="prices">
+        УСЛУГИ И ЦЕНЫ
+      </h2>
 
-<div class="services">
+      <div class="services">
 
-<!-- Только две услуги -->
+        <!-- СТРИЖКА -->
 
-<article class="service">
+        <article class="service">
 
-<h3>✂ Мужская стрижка</h3>
+          <h3>
+            ✂ Мужская стрижка
+          </h3>
 
-<p>
-Классика, фейд, кроп и др.
-</p>
+          <p>
+            Классика, фейд, кроп и др.
+          </p>
 
-<span class="price">2000 ₽</span>
+          <span class="price">
+            2000 ₽
+          </span>
 
-</article>
+        </article>
 
 
-<article class="service">
+        <!-- БОРОДА -->
 
-<h3>◉ Моделирование бороды</h3>
+        <article class="service">
 
-<p>
-Форма под характер
-</p>
+          <h3>
+            ◉ Моделирование бороды
+          </h3>
 
-<span class="price">1500 ₽</span>
+          <p>
+            Форма под характер
+          </p>
 
-</article>
+          <span class="price">
+            1500 ₽
+          </span>
 
-</div>
+        </article>
 
-<a class="btn primary" href="#contacts" style="margin-top:22px">
-Смотреть все услуги
-</a>
+      </div>
 
-</div>
+      <a
+        class="btn primary"
+        href="#contacts"
+        style="margin-top:22px"
+      >
+        Смотреть все услуги
+      </a>
 
-<div class="place-photo"></div>
+    </div>
 
-</div>
+
+    <!-- ФОТО -->
+
+    <div class="place-photo"></div>
+
+  </div>
 
 </section>
 
 
+<!-- МАСТЕР -->
+
 <section>
 
-<div class="container master">
+  <div class="container master">
 
-<div class="master-photo"></div>
+    <div class="master-photo"></div>
 
-<div class="master-copy">
+    <div class="master-copy">
 
-<div class="label">МАСТЕР</div>
+      <div class="label">
+        МАСТЕР
+      </div>
 
-<h2>ДОРА</h2>
+      <h2>
+        ДОРА
+      </h2>
 
-<p>
-Для меня барбершоп — это больше, чем работа.<br>
-Это место, где стиль говорит о тебе без слов.<br>
-Я создаю образы, которые подчёркивают характер<br>
-и подходят именно тебе.
-</p>
+      <p>
+        Для меня барбершоп — это больше, чем работа.<br>
+        Это место, где стиль говорит о тебе без слов.<br>
+        Я создаю образы, которые подчёркивают характер<br>
+        и подходят именно тебе.
+      </p>
 
-<div class="values">
+      <div class="values">
 
-<div class="value">
+        <div class="value">
 
-<div class="vicon">☆</div>
+          <div class="vicon">
+            ☆
+          </div>
 
-<div>
-<strong>ВНИМАНИЕ К ДЕТАЛЯМ</strong>
-<span>Каждая стрижка продумана до мелочей.</span>
-</div>
+          <div>
+            <strong>
+              ВНИМАНИЕ К ДЕТАЛЯМ
+            </strong>
 
-</div>
+            <span>
+              Каждая стрижка продумана до мелочей.
+            </span>
+          </div>
 
-
-<div class="value">
-
-<div class="vicon">♡</div>
-
-<div>
-<strong>ЧЕСТНОСТЬ И СОВЕТ</strong>
-<span>Подскажу, что подойдёт именно тебе.</span>
-</div>
-
-</div>
+        </div>
 
 
-<div class="value">
+        <div class="value">
 
-<div class="vicon">◇</div>
+          <div class="vicon">
+            ♡
+          </div>
 
-<div>
-<strong>АТМОСФЕРА</strong>
-<span>Уют, музыка и хороший разговор.</span>
-</div>
+          <div>
+            <strong>
+              ЧЕСТНОСТЬ И СОВЕТ
+            </strong>
 
-</div>
+            <span>
+              Подскажу, что подойдёт именно тебе.
+            </span>
+          </div>
 
-</div>
+        </div>
 
-<a class="btn" href="#contacts">
-Записаться к мастеру
-</a>
 
-</div>
+        <div class="value">
 
-</div>
+          <div class="vicon">
+            ◇
+          </div>
+
+          <div>
+            <strong>
+              АТМОСФЕРА
+            </strong>
+
+            <span>
+              Уют, музыка и хороший разговор.
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <a
+        class="btn"
+        href="#contacts"
+      >
+        Записаться к мастеру
+      </a>
+
+    </div>
+
+  </div>
 
 </section>
 
 </main>
 
 
+<!-- FOOTER -->
+
 <footer>
 
-<div class="container footer-grid">
+  <div class="container footer-grid">
 
-<div class="small-brand">
-PINK PANTHER<br>
-<span style="font-size:10px;letter-spacing:3px;color:#fff">
-BARBERSHOP
-</span>
-</div>
+    <div class="small-brand">
 
-<div>
-Курляндская, 35 · +7 (999) 781-71-05
-</div>
+      PINK PANTHER<br>
 
-<div>
-Стиль начинается с головы.
-</div>
+      <span
+        style="font-size:10px;letter-spacing:3px;color:#fff"
+      >
+        BARBERSHOP
+      </span>
 
-</div>
+    </div>
+
+    <div>
+      <a
+        href="https://yandex.ru/maps/?text=Курляндская%2C%2035%2C%20Санкт-Петербург"
+        target="_blank"
+        rel="noopener"
+      >
+        Курляндская, 35
+      </a>
+
+      ·
+
+      <a href="tel:+79997817105">
+        +7 (999) 781-71-05
+      </a>
+    </div>
+
+    <div>
+      Стиль начинается с головы.
+    </div>
+
+  </div>
 
 </footer>
 
