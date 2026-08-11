@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NOVA Consulting — стратегия, развитие и консалтинг для бизнеса">
+<title>NOVA Consulting — консалтинг для бизнеса</title>
+<style>
+
+:root{--ink:#111827;--muted:#697386;--line:#e5e9f0;--soft:#f5f7fa;--blue:#245cff;--navy:#0d1728;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{text-decoration:none;color:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.head{height:78px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:23px;font-weight:850;letter-spacing:-.06em}.logo i{font-style:normal;color:var(--blue)}nav{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:650;color:#465165}nav a:hover{color:var(--blue)}.nav-cta{background:var(--ink);color:#fff;padding:10px 16px;border-radius:9px}.menu{display:none;border:0;background:none;font-size:25px}
+.hero{padding:120px 0 100px;background:radial-gradient(circle at 82% 20%,#e8efff 0,transparent 34%),linear-gradient(135deg,#f8fafc,#fff 55%,#f2f6ff)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:800;color:var(--blue);margin-bottom:20px}.eyebrow:before{content:"";width:28px;height:2px;background:var(--blue)}h1{font-size:clamp(45px,6vw,76px);line-height:.98;letter-spacing:-.065em;margin:0 0 26px}.hero p{font-size:19px;color:var(--muted);max-width:650px;margin:0 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;font-weight:750;border:1px solid transparent}.primary{background:var(--blue);color:#fff;box-shadow:0 10px 25px rgba(36,92,255,.2)}.secondary{background:#fff;border-color:#d5dae3}.hero-card{background:var(--navy);color:#fff;border-radius:28px;padding:35px;min-height:360px;box-shadow:0 25px 70px rgba(13,23,40,.14);display:flex;flex-direction:column;justify-content:space-between}.mini{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#aab6c9;font-weight:800}.hero-card h2{font-size:32px;line-height:1.1;letter-spacing:-.04em}.hero-card p{font-size:15px;color:#b9c2d0}.line{height:1px;background:#2a3548}
+section{padding:100px 0}.soft{background:var(--soft)}.section-head{max-width:720px;margin-bottom:46px}.section-head h2,section h2{font-size:clamp(34px,4vw,52px);line-height:1.04;letter-spacing:-.05em;margin:0 0 16px}.section-head p{font-size:17px;color:var(--muted)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:22px;padding:30px;background:#fff;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 20px 60px rgba(17,24,39,.08)}.num{font-size:12px;color:var(--blue);font-weight:850;letter-spacing:.12em;margin-bottom:45px}.card h3{font-size:21px;margin:0 0 10px}.card p,.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stat{padding:30px 22px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-size:34px;letter-spacing:-.05em}.stat span{font-size:13px;color:var(--muted)}.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.quote{font-size:25px;line-height:1.35;padding:35px;border-left:3px solid var(--blue);background:var(--soft);border-radius:0 18px 18px 0}.cta{background:var(--navy);color:#fff;border-radius:28px;padding:60px}.cta p{color:#bdc5d2;max-width:650px}.pagehero{padding:90px 0 70px;background:var(--soft)}.pagehero h1{font-size:clamp(42px,5vw,64px)}.pagehero p{font-size:18px;color:var(--muted);max-width:700px}.contact{display:grid;grid-template-columns:.75fr 1.25fr;gap:50px}.contacts{display:grid;gap:22px}.contact strong{display:block}.contact span{color:var(--muted)}form{border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:0 20px 60px rgba(17,24,39,.08)}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{margin-bottom:15px}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}.field input,.field textarea{width:100%;border:1px solid #d8dde6;border-radius:10px;padding:12px 13px;font:inherit}.field textarea{min-height:160px;resize:vertical}.check{list-style:none;padding:0}.check li{padding:9px 0 9px 27px;position:relative}.check li:before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:900}footer{background:#09111f;color:#c4ccd8;padding:50px 0}.foot{display:flex;justify-content:space-between}.small{font-size:13px;color:#8490a2}
+@media(max-width:850px){.container{width:min(100% - 28px,1160px)}.hero{padding:80px 0}.hero-grid,.split,.contact{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.row{grid-template-columns:1fr}.foot{flex-direction:column;gap:20px}section{padding:70px 0}.cta{padding:38px 25px}}
+
+/* single-file navigation */
+html{scroll-behavior:smooth}
+.view{display:none}
+.view.active{display:block}
+.single-nav a{cursor:pointer}
+.success{display:none;background:#edf3ff;color:#24498e;padding:12px 15px;border-radius:10px;margin-bottom:16px}
+</style>
+</head>
+<body>
+<header>
+  <div class="container head">
+    <a class="logo" href="#home" data-page="home">NOVA<i>.</i></a>
+    <button class="menu" aria-label="Меню">☰</button>
+    <nav class="single-nav">
+      <a data-page="home">Главная</a>
+      <a data-page="about">О компании</a>
+      <a data-page="services">Услуги</a>
+      <a data-page="contacts">Контакты</a>
+      <a class="nav-cta" data-page="contacts">Обсудить задачу</a>
+    </nav>
+  </div>
+</header>
+
+<div id="home" class="view active"><section class="hero"><div class="container hero-grid"><div><div class="eyebrow">Стратегия и развитие</div><h1>Помогаем компаниям принимать сильные решения.</h1><p>Консалтинговая команда для собственников и руководителей, которым нужны ясная стратегия, понятные приоритеты и измеримый результат.</p><div class="actions"><a class="btn primary" href="contacts.html">Обсудить задачу</a><a class="btn secondary" href="services.html">Наши услуги</a></div></div><div class="hero-card"><div class="mini">NOVA / Consulting</div><div><h2>От сложной задачи — к понятному плану действий.</h2><p>Анализируем ситуацию, определяем приоритеты и помогаем внедрять решения.</p></div><div class="line"></div><div class="mini">Business advisory</div></div></div></section>
+<section><div class="container"><div class="section-head"><h2>Экспертиза, которая превращается в действие</h2><p>Не ограничиваемся рекомендациями — помогаем пройти путь от анализа до внедрения.</p></div><div class="grid3"><div class="card"><div class="num">01 / STRATEGY</div><h3>Стратегия</h3><p>Точки роста, приоритеты, новые направления и дорожная карта развития.</p></div><div class="card"><div class="num">02 / EFFICIENCY</div><h3>Операционная эффективность</h3><p>Узкие места в процессах, управлении и экономике бизнеса.</p></div><div class="card"><div class="num">03 / TRANSFORMATION</div><h3>Трансформация</h3><p>Сопровождение изменений от решения до устойчивого результата.</p></div></div></div></section>
+<section class="soft"><div class="container"><div class="section-head"><h2>Работаем на стороне бизнеса</h2><p>Фокусируемся на том, что помогает руководителю принимать решения увереннее.</p></div><div class="stats"><div class="stat"><strong>360°</strong><span>Смотрим на задачу целиком</span></div><div class="stat"><strong>1:1</strong><span>Персональный подход</span></div><div class="stat"><strong>ROI</strong><span>Фокус на эффекте</span></div><div class="stat"><strong>100%</strong><span>Конфиденциальность</span></div></div></div></section>
+<section><div class="container split"><div><div class="eyebrow">О компании</div><h2>Партнёр для важных решений</h2><p class="muted">Мы объединяем стратегический взгляд, бизнес-аналитику и практический опыт, чтобы помогать компаниям двигаться вперёд увереннее.</p><a class="btn secondary" href="about.html">Подробнее о компании</a></div><div class="quote">«Наша задача — сделать сложное управленческое решение простым для исполнения.»</div></div></section>
+<section><div class="container"><div class="cta"><div class="eyebrow" style="color:#7ea2ff">Следующий шаг</div><h2>Есть задача, которую нужно решить?</h2><p>Расскажите о ситуации — проведём короткую первичную консультацию и предложим формат работы.</p><a class="btn primary" href="contacts.html">Связаться с нами</a></div></div></section></div>
+<div id="about" class="view"><section class="pagehero"><div class="container"><div class="eyebrow">О компании</div><h1>Партнёр для важных решений</h1><p>Стратегический взгляд, аналитика и практический опыт — в одном подходе.</p></div></section>
+<section><div class="container split"><div><h2>Как мы работаем</h2><p class="muted">Начинаем с контекста и целей бизнеса. Структурируем проблему, проверяем гипотезы и формируем решения, которые можно внедрить.</p><ul class="check"><li>Чёткие критерии успеха</li><li>Решения на основе данных</li><li>Фокус на приоритетах</li><li>Понятный план действий</li></ul></div><div class="quote">Меньше сложных презентаций. Больше понятных решений.</div></div></section>
+<section class="soft"><div class="container"><div class="cta"><h2>Готовы обсудить задачу?</h2><p>Расскажите о бизнес-ситуации, и мы предложим следующий шаг.</p><a class="btn primary" href="contacts.html">Связаться с нами</a></div></div></section></div>
+<div id="services" class="view"><section class="pagehero"><div class="container"><div class="eyebrow">Услуги</div><h1>Консалтинг под конкретную задачу</h1><p>От точечного анализа до сопровождения трансформации.</p></div></section>
+<section><div class="container grid3"><div class="card"><div class="num">01</div><h3>Стратегический консалтинг</h3><p>Стратегия роста, рынок, конкуренты, новые направления и бизнес-модели.</p></div><div class="card"><div class="num">02</div><h3>Развитие бизнеса</h3><p>Возможности роста, продажи и развитие клиентского предложения.</p></div><div class="card"><div class="num">03</div><h3>Операционная эффективность</h3><p>Диагностика процессов, управленческой системы и точек потерь.</p></div><div class="card"><div class="num">04</div><h3>Организационные изменения</h3><p>Изменения структуры, ролей и процессов.</p></div><div class="card"><div class="num">05</div><h3>Аналитика и исследования</h3><p>Информация для обоснованных управленческих решений.</p></div><div class="card"><div class="num">06</div><h3>Проектное сопровождение</h3><p>Помогаем довести решения до внедрения и результата.</p></div></div></section>
+<section class="soft"><div class="container"><div class="cta"><h2>Не знаете, какая услуга нужна?</h2><p>Опишите задачу — поможем определить подходящий формат работы.</p><a class="btn primary" href="contacts.html">Обсудить задачу</a></div></div></section></div>
+<div id="contacts" class="view"><section class="pagehero"><div class="container"><div class="eyebrow">Контакты</div><h1>Давайте обсудим вашу задачу</h1><p>Оставьте сообщение — ответим и предложим удобный формат первого разговора.</p></div></section>
+<section><div class="container contact"><div class="contacts"><div><strong>Email</strong><span>hello@nova-consulting.ru</span></div><div><strong>Телефон</strong><span>+7 (000) 000-00-00</span></div><div><strong>Адрес</strong><span>Москва · Россия</span></div><div><strong>Время работы</strong><span>Пн–Пт, 09:00–18:00</span></div></div>
+<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="contact"><p style="display:none"><label>Не заполняйте: <input name="bot-field"></label></p><h2 style="font-size:30px">Обратная связь</h2><p class="muted">Расскажите в двух словах, чем можем помочь.</p><div class="row"><div class="field"><label>Имя *</label><input name="name" required></div><div class="field"><label>Email *</label><input type="email" name="email" required></div></div><div class="field"><label>Сообщение *</label><textarea name="message" required></textarea></div><button class="btn primary" type="submit">Отправить заявку</button></form></div></section></div>
+
+<script>
+document.addEventListener("DOMContentLoaded",()=>{const b=document.querySelector(".menu"),n=document.querySelector("nav");if(b&&n)b.addEventListener("click",()=>n.classList.toggle("open"));});
+const views=[...document.querySelectorAll('.view')];
+function showPage(name, push=true){
+  if(!document.getElementById(name)) name='home';
+  views.forEach(v=>v.classList.toggle('active',v.id===name));
+  document.querySelector('.nav')?.classList.remove('open');
+  document.querySelector('.single-nav')?.classList.remove('open');
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(push) history.pushState({},'', '#'+name);
+}
+document.querySelectorAll('[data-page]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault(); showPage(a.dataset.page);
+}));
+window.addEventListener('popstate',()=>showPage(location.hash.slice(1)||'home',false));
+window.addEventListener('hashchange',()=>showPage(location.hash.slice(1)||'home',false));
+
+// Demo form handler: keeps the site fully standalone.
+const form=document.querySelector('form[name="contact"]');
+if(form){
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const msg=document.createElement('div');
+    msg.className='success';
+    msg.textContent='Спасибо! Заявка принята. Для реальной отправки на почту подключим почтовый сервис.';
+    form.prepend(msg);
+    msg.style.display='block';
+    form.reset();
+  });
+}
+</script>
+</body>
+</html>
