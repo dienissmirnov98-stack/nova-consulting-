@@ -6,61 +6,614 @@
 <title>PINK PANTHER — Barbershop</title>
 <style>
 :root{--bg:#050709;--panel:#0b0f12;--pink:#f04b8a;--text:#f7f7f7;--muted:#b7bcc2;--line:#242a30}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+
 .container{width:min(1180px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(5,7,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:84px;display:flex;align-items:center;gap:35px}.brand{display:flex;align-items:center;gap:12px;margin-right:auto}.brand-mark{font-size:34px;color:var(--pink)}
-.brand-name{font-weight:800;font-size:24px;color:var(--pink)}.brand-sub{display:block;font-size:11px;letter-spacing:4px;margin-top:2px}
-nav{display:flex;gap:34px;font-size:15px}nav a:hover{color:#ff6da3}
-.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--pink);border-radius:7px;padding:13px 22px;color:#fff;background:transparent;transition:.2s}.btn.primary{background:var(--pink);color:#090a0c;font-weight:700}
-.hero{min-height:600px;display:grid;grid-template-columns:34% 66%;border-bottom:1px solid var(--line)}
-.hero-copy{padding:85px 35px 55px 0;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:25px;letter-spacing:1px}
-h1{font-size:46px;line-height:1.05;margin:8px 0 28px;color:var(--pink);letter-spacing:1px}.hero-copy p{font-size:17px;line-height:1.65;color:var(--muted)}
-.contact{margin-top:30px;display:grid;gap:17px}.contact div{display:flex;gap:14px;align-items:center}.icon{color:var(--pink);font-size:22px;width:25px;text-align:center}
-.socials{display:flex;gap:13px;margin-top:5px}.socials a{width:48px;height:48px;border:1px solid var(--pink);border-radius:50%;display:grid;place-items:center;color:var(--pink);font-weight:bold}
-.hero-photo{min-height:600px;background:url('reference.png') 63% 14%/auto 780px no-repeat;position:relative;overflow:hidden}.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg),transparent 16%,transparent 88%,rgba(5,7,9,.2))}
-section{padding:65px 0;border-bottom:1px solid var(--line)}.section-title{font-size:24px;letter-spacing:1px;margin:0 0 32px}.section-title:after{content:"";display:block;width:55px;height:2px;background:var(--pink);margin-top:10px}
-.services-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}.service{border:1px solid #30363c;border-radius:9px;padding:25px;min-height:145px;background:#080c0f}.service h3{margin:0 0 8px;font-size:17px}.service p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}.price{display:block;margin-top:17px;color:var(--pink);font-size:18px;font-weight:700}
-.place-photo{border:1px solid var(--pink);border-radius:10px;min-height:360px;background:url('reference.png') 71% 55%/auto 630px no-repeat}
-.master{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.master-photo{min-height:540px;border-radius:10px;background:url('reference.png') 35% 77%/auto 900px no-repeat}
-.label{color:var(--pink);font-size:14px;letter-spacing:2px}h2{font-size:34px;margin:8px 0 20px}.master-copy p{color:var(--muted);font-size:16px;line-height:1.7}.values{display:grid;gap:22px;margin:30px 0}.value{display:grid;grid-template-columns:42px 1fr;gap:14px}.vicon{font-size:28px;color:var(--pink)}.value strong{display:block;margin-bottom:6px}.value span{color:var(--muted);font-size:14px}
-footer{padding:45px 0;color:var(--muted)}.footer-grid{display:flex;justify-content:space-between;gap:30px;align-items:center}.small-brand{color:var(--pink);font-size:20px;font-weight:800}.mobile-menu{display:none}
-@media(max-width:850px){.container{width:min(100% - 28px,600px)}.nav{height:72px}.brand-name{font-size:19px}.brand-sub{font-size:9px}nav{display:none}.mobile-menu{display:block;color:var(--pink);font-size:25px}.hero{grid-template-columns:1fr}.hero-copy{padding:55px 0 35px}.hero-photo{height:420px;min-height:0;background-size:auto 540px;background-position:55% 12%}h1{font-size:38px}.eyebrow{font-size:21px}.services-layout,.master{grid-template-columns:1fr;gap:25px}.services{grid-template-columns:1fr}.place-photo{min-height:300px}.master-photo{min-height:430px}section{padding:48px 0}.footer-grid{flex-direction:column;align-items:flex-start}}
+
+header{
+position:sticky;
+top:0;
+z-index:20;
+background:rgba(5,7,9,.94);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--line)
+}
+
+.nav{
+height:84px;
+display:flex;
+align-items:center;
+gap:35px
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
+margin-right:auto
+}
+
+.brand-mark{
+font-size:34px;
+color:var(--pink)
+}
+
+.brand-name{
+font-weight:800;
+font-size:24px;
+color:var(--pink)
+}
+
+.brand-sub{
+display:block;
+font-size:11px;
+letter-spacing:4px;
+margin-top:2px
+}
+
+nav{
+display:flex;
+gap:34px;
+font-size:15px
+}
+
+nav a:hover{
+color:#ff6da3
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+border:1px solid var(--pink);
+border-radius:7px;
+padding:13px 22px;
+color:#fff;
+background:transparent;
+transition:.2s
+}
+
+.btn.primary{
+background:var(--pink);
+color:#090a0c;
+font-weight:700
+}
+
+.hero{
+min-height:600px;
+display:grid;
+grid-template-columns:34% 66%;
+border-bottom:1px solid var(--line)
+}
+
+.hero-copy{
+padding:85px 35px 55px 0;
+display:flex;
+flex-direction:column;
+justify-content:center
+}
+
+.eyebrow{
+font-size:25px;
+letter-spacing:1px
+}
+
+h1{
+font-size:46px;
+line-height:1.05;
+margin:8px 0 28px;
+color:var(--pink);
+letter-spacing:1px
+}
+
+.hero-copy p{
+font-size:17px;
+line-height:1.65;
+color:var(--muted)
+}
+
+.contact{
+margin-top:30px;
+display:grid;
+gap:17px
+}
+
+.contact div{
+display:flex;
+gap:14px;
+align-items:center
+}
+
+.icon{
+color:var(--pink);
+font-size:22px;
+width:25px;
+text-align:center
+}
+
+.socials{
+display:flex;
+gap:13px;
+margin-top:5px
+}
+
+.socials a{
+width:48px;
+height:48px;
+border:1px solid var(--pink);
+border-radius:50%;
+display:grid;
+place-items:center;
+color:var(--pink);
+font-weight:bold
+}
+
+.hero-photo{
+min-height:600px;
+background:url('reference.png') 63% 14%/auto 780px no-repeat;
+position:relative;
+overflow:hidden
+}
+
+.hero-photo:after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(
+90deg,
+var(--bg),
+transparent 16%,
+transparent 88%,
+rgba(5,7,9,.2)
+)
+}
+
+section{
+padding:65px 0;
+border-bottom:1px solid var(--line)
+}
+
+.section-title{
+font-size:24px;
+letter-spacing:1px;
+margin:0 0 32px
+}
+
+.section-title:after{
+content:"";
+display:block;
+width:55px;
+height:2px;
+background:var(--pink);
+margin-top:10px
+}
+
+.services-layout{
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:40px
+}
+
+.services{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px
+}
+
+.service{
+border:1px solid #30363c;
+border-radius:9px;
+padding:25px;
+min-height:145px;
+background:#080c0f
+}
+
+.service h3{
+margin:0 0 8px;
+font-size:17px
+}
+
+.service p{
+margin:0;
+color:var(--muted);
+font-size:13px;
+line-height:1.5
+}
+
+.price{
+display:block;
+margin-top:17px;
+color:var(--pink);
+font-size:18px;
+font-weight:700
+}
+
+.place-photo{
+border:1px solid var(--pink);
+border-radius:10px;
+min-height:360px;
+background:url('reference.png') 71% 55%/auto 630px no-repeat
+}
+
+.master{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:55px;
+align-items:center
+}
+
+.master-photo{
+min-height:540px;
+border-radius:10px;
+background:url('reference.png') 35% 77%/auto 900px no-repeat
+}
+
+.label{
+color:var(--pink);
+font-size:14px;
+letter-spacing:2px
+}
+
+h2{
+font-size:34px;
+margin:8px 0 20px
+}
+
+.master-copy p{
+color:var(--muted);
+font-size:16px;
+line-height:1.7
+}
+
+.values{
+display:grid;
+gap:22px;
+margin:30px 0
+}
+
+.value{
+display:grid;
+grid-template-columns:42px 1fr;
+gap:14px
+}
+
+.vicon{
+font-size:28px;
+color:var(--pink)
+}
+
+.value strong{
+display:block;
+margin-bottom:6px
+}
+
+.value span{
+color:var(--muted);
+font-size:14px
+}
+
+footer{
+padding:45px 0;
+color:var(--muted)
+}
+
+.footer-grid{
+display:flex;
+justify-content:space-between;
+gap:30px;
+align-items:center
+}
+
+.small-brand{
+color:var(--pink);
+font-size:20px;
+font-weight:800
+}
+
+.mobile-menu{
+display:none
+}
+
+@media(max-width:850px){
+
+.container{
+width:min(100% - 28px,600px)
+}
+
+.nav{
+height:72px
+}
+
+.brand-name{
+font-size:19px
+}
+
+.brand-sub{
+font-size:9px
+}
+
+nav{
+display:none
+}
+
+.mobile-menu{
+display:block;
+color:var(--pink);
+font-size:25px
+}
+
+.hero{
+grid-template-columns:1fr
+}
+
+.hero-copy{
+padding:55px 0 35px
+}
+
+.hero-photo{
+height:420px;
+min-height:0;
+background-size:auto 540px;
+background-position:55% 12%
+}
+
+h1{
+font-size:38px
+}
+
+.eyebrow{
+font-size:21px
+}
+
+.services-layout,
+.master{
+grid-template-columns:1fr;
+gap:25px
+}
+
+.services{
+grid-template-columns:1fr
+}
+
+.place-photo{
+min-height:300px
+}
+
+.master-photo{
+min-height:430px
+}
+
+section{
+padding:48px 0
+}
+
+.footer-grid{
+flex-direction:column;
+align-items:flex-start
+}
+
+}
 </style>
 </head>
+
 <body>
-<header><div class="container nav">
-<a class="brand" href="#"><span class="brand-mark">🐾</span><span><span class="brand-name">PINK PANTHER</span><span class="brand-sub">BARBERSHOP</span></span></a>
-<nav><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#contacts">Контакты</a></nav>
-<a class="btn" href="#contacts">Записаться онлайн</a><span class="mobile-menu">☰</span>
-</div></header>
+
+<header>
+<div class="container nav">
+
+<a class="brand" href="#">
+<span class="brand-mark">🐾</span>
+<span>
+<span class="brand-name">PINK PANTHER</span>
+<span class="brand-sub">BARBERSHOP</span>
+</span>
+</a>
+
+<nav>
+<a href="#services">Услуги</a>
+<a href="#prices">Цены</a>
+<a href="#contacts">Контакты</a>
+</nav>
+
+<a class="btn" href="#contacts">Записаться онлайн</a>
+
+<span class="mobile-menu">☰</span>
+
+</div>
+</header>
+
 <main>
-<section class="hero"><div class="container hero-copy">
-<div class="eyebrow">НЕ ПРОСТО СТРИЖКА.</div><h1>СТИЛЬ ЖИЗНИ.</h1>
-<p>Мужские стрижки, борода и уход — для тех, кто ценит качество и атмосферу.</p>
+
+<section class="hero">
+
+<div class="container hero-copy">
+
+<div class="eyebrow">НЕ ПРОСТО СТРИЖКА.</div>
+
+<h1>СТИЛЬ ЖИЗНИ.</h1>
+
+<p>
+Мужские стрижки, борода и уход — для тех, кто ценит качество и атмосферу.
+</p>
+
 <div class="contact" id="contacts">
-<div><span class="icon">⌖</span><span>Курляндская, 35<br><small style="color:var(--muted)">Отель Areal inn</small></span></div>
-<div><span class="icon">⌕</span><span>+7 (999) 781-71-05</span></div>
-<div class="socials"><a href="#">◎</a><a href="#">vk</a><a href="#">➤</a></div>
-</div></div><div class="hero-photo"></div></section>
-<section id="services"><div class="container services-layout"><div>
+
+<div>
+<span class="icon">⌖</span>
+<span>
+Курляндская, 35<br>
+<small style="color:var(--muted)">Отель Areal inn</small>
+</span>
+</div>
+
+<div>
+<span class="icon">⌕</span>
+<span>+7 (999) 781-71-05</span>
+</div>
+
+<div class="socials">
+<a href="#">◎</a>
+<a href="#">vk</a>
+<a href="#">➤</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-photo"></div>
+
+</section>
+
+
+<section id="services">
+
+<div class="container services-layout">
+
+<div>
+
 <h2 class="section-title" id="prices">УСЛУГИ И ЦЕНЫ</h2>
+
 <div class="services">
-<article class="service"><h3>✂ Мужская стрижка</h3><p>Классика, фейд, кроп и др.</p><span class="price">2000 ₽</span></article>
-<article class="service"><h3>◉ Моделирование бороды</h3><p>Форма под характер</p><span class="price">1500 ₽</span></article>
-<article class="service"><h3>⌁ Бритьё</h3><p>Опасной бритвой</p><span class="price">800 ₽</span></article>
-<article class="service"><h3>◍ Укладка</h3><p>Подберём стиль и средства</p><span class="price">500 ₽</span></article>
-</div><a class="btn primary" href="#contacts" style="margin-top:22px">Смотреть все услуги</a>
-</div><div class="place-photo"></div></div></section>
-<section><div class="container master"><div class="master-photo"></div><div class="master-copy">
-<div class="label">МАСТЕР</div><h2>ДОРА</h2>
-<p>Для меня барбершоп — это больше, чем работа.<br>Это место, где стиль говорит о тебе без слов.<br>Я создаю образы, которые подчёркивают характер<br>и подходят именно тебе.</p>
+
+<!-- Только две услуги -->
+
+<article class="service">
+
+<h3>✂ Мужская стрижка</h3>
+
+<p>
+Классика, фейд, кроп и др.
+</p>
+
+<span class="price">2000 ₽</span>
+
+</article>
+
+
+<article class="service">
+
+<h3>◉ Моделирование бороды</h3>
+
+<p>
+Форма под характер
+</p>
+
+<span class="price">1500 ₽</span>
+
+</article>
+
+</div>
+
+<a class="btn primary" href="#contacts" style="margin-top:22px">
+Смотреть все услуги
+</a>
+
+</div>
+
+<div class="place-photo"></div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<div class="container master">
+
+<div class="master-photo"></div>
+
+<div class="master-copy">
+
+<div class="label">МАСТЕР</div>
+
+<h2>ДОРА</h2>
+
+<p>
+Для меня барбершоп — это больше, чем работа.<br>
+Это место, где стиль говорит о тебе без слов.<br>
+Я создаю образы, которые подчёркивают характер<br>
+и подходят именно тебе.
+</p>
+
 <div class="values">
-<div class="value"><div class="vicon">☆</div><div><strong>ВНИМАНИЕ К ДЕТАЛЯМ</strong><span>Каждая стрижка продумана до мелочей.</span></div></div>
-<div class="value"><div class="vicon">♡</div><div><strong>ЧЕСТНОСТЬ И СОВЕТ</strong><span>Подскажу, что подойдёт именно тебе.</span></div></div>
-<div class="value"><div class="vicon">◇</div><div><strong>АТМОСФЕРА</strong><span>Уют, музыка и хороший разговор.</span></div></div>
-</div><a class="btn" href="#contacts">Записаться к мастеру</a>
-</div></div></section>
+
+<div class="value">
+
+<div class="vicon">☆</div>
+
+<div>
+<strong>ВНИМАНИЕ К ДЕТАЛЯМ</strong>
+<span>Каждая стрижка продумана до мелочей.</span>
+</div>
+
+</div>
+
+
+<div class="value">
+
+<div class="vicon">♡</div>
+
+<div>
+<strong>ЧЕСТНОСТЬ И СОВЕТ</strong>
+<span>Подскажу, что подойдёт именно тебе.</span>
+</div>
+
+</div>
+
+
+<div class="value">
+
+<div class="vicon">◇</div>
+
+<div>
+<strong>АТМОСФЕРА</strong>
+<span>Уют, музыка и хороший разговор.</span>
+</div>
+
+</div>
+
+</div>
+
+<a class="btn" href="#contacts">
+Записаться к мастеру
+</a>
+
+</div>
+
+</div>
+
+</section>
+
 </main>
-<footer><div class="container footer-grid"><div class="small-brand">PINK PANTHER<br><span style="font-size:10px;letter-spacing:3px;color:#fff">BARBERSHOP</span></div><div>Курляндская, 35 · +7 (999) 781-71-05</div><div>Стиль начинается с головы.</div></div></footer>
-</body></html>
+
+
+<footer>
+
+<div class="container footer-grid">
+
+<div class="small-brand">
+PINK PANTHER<br>
+<span style="font-size:10px;letter-spacing:3px;color:#fff">
+BARBERSHOP
+</span>
+</div>
+
+<div>
+Курляндская, 35 · +7 (999) 781-71-05
+</div>
+
+<div>
+Стиль начинается с головы.
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
